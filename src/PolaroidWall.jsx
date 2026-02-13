@@ -4,8 +4,9 @@ const memories = [
   {
     id: 1,
     date: "Feb 24, 2024",
-    title: "First date nervese",
+    title: "First date nerves",
     caption: "Couldn't stop smiling the whole night",
+    image: "/photos/1.jpg",
     rotation: -4,
     offset: { x: -8, y: 0 },
   },
@@ -14,6 +15,7 @@ const memories = [
     date: "March 18, 2024",
     title: "Clay Throwing!",
     caption: "Getting down and dirty",
+    image: "/photos/2.JPG",
     rotation: 3,
     offset: { x: 12, y: 5 },
   },
@@ -22,6 +24,7 @@ const memories = [
     date: "April 13, 2024",
     title: "On the run!",
     caption: "Senior year ran by too fast!",
+    image: "/photos/3.jpg",
     rotation: -2,
     offset: { x: -5, y: -3 },
   },
@@ -30,6 +33,7 @@ const memories = [
     date: "May 10, 2024",
     title: "We Graduated!",
     caption: "Moving on to the next chapter",
+    image: "/photos/4.jpg",
     rotation: 5,
     offset: { x: 10, y: 8 },
   },
@@ -38,6 +42,7 @@ const memories = [
     date: "June 30, 2024",
     title: "Reunited!",
     caption: "Came back to the one we love after long Asia trips",
+    image: "/photos/5.jpg",
     rotation: -3,
     offset: { x: -10, y: 2 },
   },
@@ -46,6 +51,7 @@ const memories = [
     date: "July 24, 2024",
     title: "Return to Austin",
     caption: "Back to where we started",
+    image: "/photos/6.jpg",
     rotation: 2,
     offset: { x: 6, y: -5 },
   },
@@ -53,7 +59,8 @@ const memories = [
     id: 7,
     date: "August 25, 2024",
     title: "Central Park",
-    caption: "We didn't say a word. We didn't need to 🌅",
+    caption: "Exploring NYC",
+    image: "/photos/7.jpg",
     rotation: -5,
     offset: { x: -12, y: 4 },
   },
@@ -62,40 +69,99 @@ const memories = [
     date: "October 14, 2024",
     title: "Apple Picking",
     caption: "Out of all the apples, I picked you!",
+    image: "/photos/8.jpg",
     rotation: 4,
     offset: { x: 8, y: -2 },
   },
   {
     id: 9,
-    date: "Feburary 14, 2025",
+    date: "November 3, 2025",
     title: "Candle Making",
     caption: "Two hearts still on fire",
+    image: "/photos/9.JPG",
     rotation: -1,
     offset: { x: -3, y: 6 },
   },
   {
     id: 10,
-    date: "March 1, 2025",
-    title: "First International Trip!",
-    caption: "You had me at 'cheerio!",
+    date: "Feburary 14, 2025",
+    title: "Happy Valentines Day!",
+    caption: "I can show you the world...",
+    image: "/photos/10.JPG",
     rotation: 3,
     offset: { x: 14, y: -4 },
   },
   {
     id: 11,
-    date: "May 2, 2025",
-    title: "Jam Session",
-    caption: "Making music AND love",
+    date: "March 1, 2025",
+    title: "First International Trip!",
+    caption: "You had me at 'cheerio!",
+    image: "/photos/11.jpg",
     rotation: -4,
     offset: { x: -6, y: 3 },
   },
   {
     id: 12,
+    date: "May 2, 2025",
+    title: "Jam Session",
+    caption: "Making music AND love",
+    image: "/photos/12.jpg",
+    rotation: 2,
+    offset: { x: 9, y: -6 },
+  },
+  {
+    id: 13,
     date: "June 8, 2025",
     title: "GovBall",
     caption: "Singing Sofia with Sophia",
-    rotation: 2,
-    offset: { x: 9, y: -6 },
+    image: "/photos/13.jpg",
+    rotation: -3,
+    offset: { x: -7, y: 5 },
+  },
+  {
+    id: 14,
+    date: "June 21, 2025",
+    title: "Coney Island!",
+    caption: "Coney with someone Corny",
+    image: "/photos/14.jpg",
+    rotation: 4,
+    offset: { x: 11, y: -3 },
+  },
+  {
+    id: 15,
+    date: "July 16, 2025",
+    title: "Dave and Busters!",
+    caption: "Fell in love with a gamer girl",
+    image: "/photos/15.jpg",
+    rotation: -2,
+    offset: { x: -9, y: 7 },
+  },
+  {
+    id: 16,
+    date: "August 28, 2025",
+    title: "1.5 Years!",
+    caption: "We need to have our own Culinary Class Wars",
+    image: "/photos/16.jpg",
+    rotation: 5,
+    offset: { x: 8, y: -6 },
+  },
+  {
+    id: 17,
+    date: "October 13, 2025",
+    title: "Arboretum",
+    caption: "Awww-boretum",
+    image: "/photos/17.jpg",
+    rotation: -4,
+    offset: { x: -11, y: 2 },
+  },
+  {
+    id: 18,
+    date: "November 8, 2026",
+    title: "iFLY",
+    caption: "Hearts still fluttering",
+    image: "/photos/18.jpg",
+    rotation: 3,
+    offset: { x: 13, y: -4 },
   },
 ];
 
@@ -161,7 +227,7 @@ function PinOrTape({ variant, index }) {
 }
 
 function Polaroid({ memory, index, isVisible, onClick, isSelected }) {
-  const attachments = ["pin", "tape", "pin", "tape", "pin", "tape", "pin", "tape", "pin", "tape", "pin", "tape"];
+  const attachments = ["pin", "tape", "pin", "tape", "pin", "tape", "pin", "tape", "pin", "tape", "pin", "tape", "pin", "tape", "pin", "tape", "pin", "tape"];
 
   return (
     <div
@@ -201,39 +267,11 @@ function Polaroid({ memory, index, isVisible, onClick, isSelected }) {
             overflow: "hidden",
           }}
         >
-          {/* Subtle grain texture */}
-          <div
-            style={{
-              position: "absolute",
-              inset: 0,
-              opacity: 0.4,
-              backgroundImage: `url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.5'/%3E%3C/svg%3E")`,
-            }}
+          <img
+            src={memory.image}
+            alt={memory.title}
+            style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
           />
-
-          <div
-            style={{
-              position: "absolute",
-              inset: 0,
-              display: "flex",
-              flexDirection: "column",
-              alignItems: "center",
-              justifyContent: "center",
-              gap: "6px",
-            }}
-          >
-            <span style={{ fontSize: "28px", opacity: 0.3 }}>📷</span>
-            <span
-              style={{
-                fontFamily: "'Caveat', cursive",
-                fontSize: "13px",
-                color: "#999",
-                opacity: 0.6,
-              }}
-            >
-              add photo
-            </span>
-          </div>
         </div>
 
         {/* Caption area */}
@@ -328,25 +366,15 @@ function ExpandedPolaroid({ memory, onClose }) {
             width: "100%",
             aspectRatio: "1",
             background: "linear-gradient(135deg, #E8E4DE, #D8D4CE)",
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "center",
-            justifyContent: "center",
             position: "relative",
+            overflow: "hidden",
           }}
         >
-          <span style={{ fontSize: "40px", opacity: 0.3 }}>📷</span>
-          <span
-            style={{
-              fontFamily: "'Caveat', cursive",
-              fontSize: "15px",
-              color: "#999",
-              opacity: 0.5,
-              marginTop: "8px",
-            }}
-          >
-            your photo here
-          </span>
+          <img
+            src={memory.image}
+            alt={memory.title}
+            style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
+          />
         </div>
 
         {/* Caption */}
@@ -406,7 +434,245 @@ function StringLine({ from, to }) {
   );
 }
 
+const NO_MESSAGES = [
+  "No",
+  "Are you sure?",
+  "Really sure?",
+  "Think again!",
+  "Last chance!",
+  "Surely not?",
+  "You're breaking my heart!",
+  "I'm gonna cry...",
+  "You're making a mistake!",
+  "Have a heart!",
+  "Don't be so cold!",
+  "Change of heart?",
+  "Pleeeease?",
+  "NO??? 😭",
+  "You're kidding right?",
+];
+
+const YES_MESSAGES = [
+  "Yes!",
+  "Yes!",
+  "Yes!",
+  "YES!",
+  "YES! 💕",
+  "YES!! 💕",
+  "YES!!! 💕",
+  "YES!!!! 😍",
+  "YES!!!!! 😍",
+  "YES!!!!!! 🥰",
+  "YES!!!!!!! 🥰",
+  "YESSSSS 💗",
+  "YESSSSSS 💗",
+  "YESSSSSSS 💝",
+  "YESSSSSSSS 💝",
+];
+
+function ValentineGame({ onAccept }) {
+  const [noCount, setNoCount] = useState(0);
+  const [accepted, setAccepted] = useState(false);
+
+  const yesScale = 1 + noCount * 0.35;
+  const noText = NO_MESSAGES[Math.min(noCount, NO_MESSAGES.length - 1)];
+  const yesText = YES_MESSAGES[Math.min(noCount, YES_MESSAGES.length - 1)];
+
+  const handleNo = () => {
+    setNoCount((prev) => prev + 1);
+  };
+
+  const handleYes = () => {
+    setAccepted(true);
+    setTimeout(() => onAccept(), 2000);
+  };
+
+  return (
+    <div
+      style={{
+        minHeight: "100vh",
+        background: "#F7F5F2",
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+        justifyContent: "center",
+        padding: "40px 24px",
+        position: "relative",
+        overflow: "hidden",
+      }}
+    >
+      <style>{`
+        @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=DM+Mono:wght@300;400&family=DM+Sans:wght@300;400;500&display=swap');
+        @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes heartBeat { 0%, 100% { transform: scale(1); } 14% { transform: scale(1.3); } 28% { transform: scale(1); } 42% { transform: scale(1.3); } 70% { transform: scale(1); } }
+        @keyframes celebrateIn { from { opacity: 0; transform: scale(0.5); } to { opacity: 1; transform: scale(1); } }
+        @keyframes floatUp { 0% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; transform: translateY(-200px); } }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+      `}</style>
+
+      {accepted ? (
+        <div
+          style={{
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            animation: "celebrateIn 0.5s cubic-bezier(0.23, 1, 0.32, 1)",
+          }}
+        >
+          {/* Floating hearts */}
+          {Array.from({ length: 12 }).map((_, i) => (
+            <div
+              key={i}
+              style={{
+                position: "fixed",
+                bottom: "-20px",
+                left: `${5 + Math.random() * 90}%`,
+                fontSize: `${20 + Math.random() * 24}px`,
+                animation: `floatUp ${2 + Math.random() * 2}s ease-out ${Math.random() * 0.8}s forwards`,
+                opacity: 0,
+                animationFillMode: "forwards",
+              }}
+            >
+              {["💕", "💗", "💝", "💖", "❤️", "🥰"][i % 6]}
+            </div>
+          ))}
+          <div style={{ fontSize: "80px", marginBottom: "24px", animation: "heartBeat 1s ease-in-out infinite" }}>
+            💝
+          </div>
+          <h1
+            style={{
+              fontFamily: "'Caveat', cursive",
+              fontSize: "clamp(36px, 10vw, 60px)",
+              color: "#3A3530",
+              fontWeight: 700,
+              textAlign: "center",
+              lineHeight: 1.2,
+            }}
+          >
+            Yay!!!
+          </h1>
+          <p
+            style={{
+              fontFamily: "'DM Sans', sans-serif",
+              fontSize: "clamp(16px, 4vw, 20px)",
+              color: "#8A8580",
+              fontWeight: 300,
+              marginTop: "8px",
+            }}
+          >
+            I knew you'd say yes 😊
+          </p>
+        </div>
+      ) : (
+        <>
+          <div
+            key={noCount}
+            style={{
+              width: "clamp(140px, 40vw, 200px)",
+              marginBottom: "24px",
+              background: "#FAFAF8",
+              padding: "8px 8px 28px 8px",
+              boxShadow: "0 8px 30px rgba(0,0,0,0.1)",
+              transform: `rotate(${noCount === 0 ? -2 : -4 + (noCount % 5) * 2}deg)`,
+              animation: noCount > 0 ? "heartBeat 0.6s ease-in-out" : "fadeUp 0.8s ease-out",
+              zIndex: 1,
+            }}
+          >
+            <div style={{ width: "100%", aspectRatio: "1", overflow: "hidden", background: "#E8E4DE" }}>
+              <img
+                src={`/photos/${(noCount % 8) + 19}.jpg`}
+                alt="us"
+                style={{ width: "100%", height: "100%", objectFit: "cover", display: "block" }}
+              />
+            </div>
+            <p
+              style={{
+                fontFamily: "'Caveat', cursive",
+                fontSize: "13px",
+                color: "#A09A90",
+                textAlign: "center",
+                marginTop: "8px",
+              }}
+            >
+              {noCount === 0 ? "look at us!" : "how can you say no to this?"}
+            </p>
+          </div>
+
+          <h1
+            style={{
+              fontFamily: "'Caveat', cursive",
+              fontSize: "clamp(32px, 8vw, 52px)",
+              color: "#3A3530",
+              fontWeight: 700,
+              textAlign: "center",
+              lineHeight: 1.2,
+              marginBottom: "32px",
+              animation: "fadeUp 0.8s ease-out 0.15s both",
+              zIndex: 1,
+            }}
+          >
+            Will you be my
+            <br />
+            Valentine?
+          </h1>
+
+          <div
+            style={{
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "center",
+              gap: "16px",
+              animation: "fadeUp 0.8s ease-out 0.3s both",
+              zIndex: 1,
+            }}
+          >
+            <button
+              onClick={handleYes}
+              style={{
+                fontFamily: "'DM Sans', sans-serif",
+                fontSize: `${Math.min(15 + noCount * 4, 36)}px`,
+                fontWeight: 500,
+                color: "#F7F5F2",
+                background: "#E86F5A",
+                border: "none",
+                padding: `${12 + noCount * 5}px ${32 + noCount * 10}px`,
+                borderRadius: "100px",
+                cursor: "pointer",
+                transition: "all 0.3s cubic-bezier(0.23, 1, 0.32, 1)",
+                transform: `scale(${yesScale})`,
+                boxShadow: "0 4px 16px rgba(232, 111, 90, 0.3)",
+              }}
+            >
+              {yesText}
+            </button>
+
+            <button
+              onClick={handleNo}
+              style={{
+                fontFamily: "'DM Sans', sans-serif",
+                fontSize: `${Math.max(15 - noCount * 1.5, 8)}px`,
+                fontWeight: 400,
+                color: "#8A8580",
+                background: "transparent",
+                border: "1.5px solid #D4CFC8",
+                padding: `${Math.max(10 - noCount * 1.5, 4)}px ${Math.max(24 - noCount * 3, 12)}px`,
+                borderRadius: "100px",
+                cursor: "pointer",
+                transition: "all 0.3s ease",
+                opacity: Math.max(1 - noCount * 0.1, 0.3),
+              }}
+            >
+              {noText}
+            </button>
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
 export default function PolaroidWall() {
+  const [phase, setPhase] = useState("valentine");
   const [started, setStarted] = useState(false);
   const [visibleCards, setVisibleCards] = useState(new Set());
   const [selectedId, setSelectedId] = useState(null);
@@ -450,6 +716,10 @@ export default function PolaroidWall() {
   const handleClick = useCallback((id) => setSelectedId(id), []);
   const handleClose = useCallback(() => setSelectedId(null), []);
   const selectedMemory = memories.find((m) => m.id === selectedId);
+
+  if (phase === "valentine") {
+    return <ValentineGame onAccept={() => setPhase("landing")} />;
+  }
 
   if (!started) {
     return (
@@ -664,7 +934,7 @@ export default function PolaroidWall() {
             animation: "fadeUp 0.6s ease-out 0.1s both",
           }}
         >
-          tap a photo to see the full memory
+          Tap a photo to see the full memory
         </p>
       </div>
 
